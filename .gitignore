@@ -1,0 +1,15 @@
+# 编译产物
+*.exe
+*.exe~
+wangcheng-linux
+/app
+
+# 运行时数据库与对局存档（首次启动自动生成）
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# 系统文件
+.DS_Store
+Thumbs.db
